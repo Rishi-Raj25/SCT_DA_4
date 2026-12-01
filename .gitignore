@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
+desktop.ini
+.DS_Store
+marketing_campaign_dataset.csv
+outputs/cleaned_marketing_dataset.csv
